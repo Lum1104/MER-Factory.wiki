@@ -1,5 +1,11 @@
 _**Welcome to the MER-Factory wiki! The following is the development roadmap of MER-Factory**_
 
+TODO LIST:
+1. Batch Inference: Implement efficient batch inference for Hugging Face models to enable high-throughput processing.
+2. Model API: Develop a lightweight API server for model access, which will decouple dependencies and simplify integration.
+3. Expanded Modality Support: Introduce feature extraction tools for new modalities, beginning with audio.
+4. End-to-End Tutorial: Create a comprehensive tutorial to guide users through a complete workflow.
+
 # **MER-Factory Technical Development Roadmap**
 
 ## Overview
@@ -38,11 +44,11 @@ The factory will support the following core tasks, with the flexibility to handl
 
 ---
 
-#### **III. LLM Training Pipeline**
+#### **III. LLM Training Pipeline** 
 
 Use the export dataset to fine-tune model with:
 
-* LLaMA-Factory
+* LLaMA-Factory **(Done)**
 * MS-Swift (ModelScope Swift)
 
 ---
